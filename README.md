@@ -1,16 +1,79 @@
-# React + Vite
+# React Landing Pages Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project contains multiple landing page variations built with React, Vite, and Tailwind CSS.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Multiple landing page variations (LP1 and LP2)
+- Responsive design with Tailwind CSS
+- Component-based architecture
+- Course listings
+- Lead generation form
+- Fees information modal
+- Interactive navigation
 
-## React Compiler
+## 📦 Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+src/
+├── components/       # Reusable components
+│   ├── Courses.jsx
+│   ├── FeesModal.jsx
+│   ├── Footer.jsx
+│   ├── Hero.jsx
+│   ├── LeadForm.jsx
+│   ├── Navbar.jsx
+│   └── Overview.jsx
+├── pages/           # Page components
+│   ├── LP1.jsx
+│   └── LP2.jsx
+└── assets/          # Static assets
+```
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Tailwind CSS
+- PostCSS
+- ESLint
+
+## 🚀 Getting Started
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Run development server:**
+   ```bash
+   npm run dev
+   ```
+
+3. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+## 🌐 Deployment
+
+This project is configured for deployment on Vercel. The `vercel.json` configuration file handles routing and deployment settings.
+
+## 📝 Development Guidelines
+
+- Follow the component-based architecture
+- Use Tailwind CSS for styling
+- Maintain responsive design principles
+- Follow ESLint guidelines for code consistency
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
